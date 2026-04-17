@@ -20,8 +20,9 @@ function App() {
 
       <button
         onClick={() => {
-          console.log(name);
-          console.log(email);
+          console.log(name, email);
+          setName("");
+          setEmail("");
         }}
       >
         Submit
